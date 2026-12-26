@@ -1,0 +1,26 @@
+[
+  {
+    "filename": "kokoro_onnx-0.4.9-py3-none-any.whl",
+    "bytes": 17794,
+    "sha256": "e0b51d62525166af795db715c7f0efb80233621b5ddc0766ed68995545589d9e",
+    "source": "https://pypi.org/project/kokoro-onnx/0.4.9/#files"
+  },
+  {
+    "filename": "numpy-2.2.6-cp311-cp311-macosx_14_0_arm64.whl",
+    "bytes": 5352616,
+    "sha256": "3d70692235e759f260c3d837193090014aebdf026dfd167834bcba43e30c2a42",
+    "source": "https://pypi.org/project/numpy/2.2.6/#files"
+  },
+  {
+    "filename": "onnxruntime-1.22.1-cp311-cp311-macosx_13_0_universal2.whl",
+    "bytes": 34324148,
+    "sha256": "f4581bccb786da68725d8eac7c63a8f31a89116b8761ff8b4989dc58b61d49a0",
+    "source": "https://pypi.org/project/onnxruntime/1.22.1/#files"
+  },
+  {
+    "filename": "packaging-26.4-py3-none-any.whl",
+    "bytes": 140049,
+    "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+    "source": "https://pypi.org/project/packaging/26.4/#files"
+  }
+]
